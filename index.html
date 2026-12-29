@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="intro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hala Mahfouz</title>
+<meta name="description" content="Hala Mahfouz, disability rights advocate, social entrepreneur and founder of Rafeeq.">
+<meta name="theme-color" content="#f6f6f1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23053f19'/%3E%3Ctext x='16' y='22' font-family='serif' font-size='17' fill='white' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff" crossorigin href="fonts/anton.woff">
+<script>
+(function (d) {
+  var ar = false, seen = false; try { ar = localStorage.getItem('hala-lang') === 'ar'; seen = !!localStorage.getItem('hala-seen'); localStorage.setItem('hala-seen', '1'); } catch (e) {}
+  if (ar) { d.lang = 'ar'; d.dir = 'rtl'; } if (seen) d.classList.add('again');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.remove('intro');
+  // a picture that fails to arrive is asked for again by itself
+  var wait = [600, 1800, 4000, 9000];
+  addEventListener('error', function (e) { var i = e.target; if (!i || i.tagName !== 'IMG') return; var n = +(i.dataset.r || 0); i.classList.add('late'); if (n >= wait.length) return; i.dataset.r = n + 1;
+    setTimeout(function () { ['srcset', 'src'].forEach(function (a) { var v = i.getAttribute(a); if (v) i.setAttribute(a, v.replace(/(\.webp|\.svg)(\?r=\d)?/g, '$1?r=' + (n + 1))); }); }, wait[n]); }, true);
+  document.addEventListener('load', function (e) { if (e.target.tagName === 'IMG') e.target.classList.remove('late'); }, true);
+})(document.documentElement);
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#who" data-t="skip"></a>
+<div class="open" aria-hidden="true"><p class="open__p"><span>P</span><span>O</span><span>R</span><span>T</span><span>F</span><span>O</span><span>L</span><span>I</span><span>O</span></p><p class="open__n"><span data-open></span></p></div>
+
+<header class="top" id="top">
+  <a class="top__n" href="#home"><i aria-hidden="true"></i><span data-t="title"></span></a>
+  <nav class="top__l" data-ta="aria-label:nav"><a href="#home" data-t="n1"></a><a href="#who" data-t="n2"></a><a href="#rafeeq" data-t="n3"></a><a href="#work" data-t="n4"></a><a href="#contact" data-t="n5"></a></nav>
+  <div class="lang" role="group" data-ta="aria-label:lang"><button type="button" data-lang="en" lang="en">English</button><button type="button" data-lang="ar" lang="ar">العربية</button></div>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</header>
+<div class="menu" id="menu" hidden><nav data-ta="aria-label:nav"><a href="#home" data-t="n1"></a><a href="#who" data-t="n2"></a><a href="#rafeeq" data-t="n3"></a><a href="#work" data-t="n4"></a><a href="#contact" data-t="n5"></a></nav></div>
+
+<main>
+<!-- FIRST EXPERIENCE: Hala. Every visit begins here -->
+<div class="view" id="view-hala">
+<section class="hero" id="home" data-nav="home">
+  <div class="hero__t">
+    <h1><span class="ln"><span data-t="first"></span></span><span class="ln ln--2"><span data-t="last"></span></span></h1>
+    <div class="say"><p class="hi" data-t="hi"></p><p class="now" data-t="now"></p><a class="go" href="#rafeeq" data-enter><span data-t="explore"></span><i></i></a></div>
+  </div>
+  <button class="face" id="face" type="button"><span class="face__f" data-img="hala-1" data-eager></span><span class="face__c"><i></i><em data-t="flip"></em></span></button>
+</section>
+<section class="who" id="who" data-tone="dark" data-nav="who">
+  <div class="who__v"><video id="film" muted loop playsinline preload="none" poster="media/hala-poster.webp" aria-hidden="true" tabindex="-1" disablepictureinpicture></video></div>
+  <div class="who__t"><h2 class="serif rv" data-t="who"></h2><p class="bio" data-t="bio" data-lead></p></div>
+  <button class="kbd" id="film-pause" type="button"></button>
+</section>
+<section class="door" data-nav="who"><a class="door__c" id="door" href="#rafeeq" data-enter><img src="img/rafeeq.svg" alt="Rafeeq" width="556" height="170"><span><em data-t="explore"></em><i></i></span></a></section>
+</div>
+
+<!-- SECOND EXPERIENCE: Rafeeq. Opened by the portrait, the button, or the menu -->
+<div class="view" id="view-rafeeq" hidden>
+<section class="cov" id="rafeeq" data-tone="dark" data-nav="rafeeq">
+  <button class="cov__p" id="cover" type="button" data-ta="aria-label:back"><span data-img="hala-rafeeq" data-eager data-sizes="(max-width:899px) 100vw, 48vw"></span></button>
+  <div class="cov__t"><h2 tabindex="-1" id="cov-h"><img src="img/rafeeq.svg" alt="Rafeeq" width="556" height="170"></h2><p class="hi" data-t="hi2"></p><p class="now" data-t="now2"></p><p class="cov__d" data-t="p2"></p>
+    <p class="cov__a"><a class="go go--w" href="#home"><i class="b"></i><span data-t="back"></span></a><a class="lnk" href="#who" data-t="more"></a></p></div>
+</section>
+<section class="mis" data-nav="rafeeq"><h2 data-t="r1" data-rise></h2><p class="mis__p rv" data-t="r2"></p><ul class="serv"><li class="rv" data-t="s1"></li><li class="rv" data-t="s2"></li><li class="rv" data-t="s3"></li><li class="rv" data-t="s4"></li></ul></section>
+<section class="room" id="room" data-tone="dark" data-nav="rafeeq"><div class="room__s"><div class="room__v"></div><h2 id="room-h"></h2></div></section>
+<section class="founder" id="founder" data-nav="rafeeq"><h2 data-t="f" data-rise></h2>
+  <div class="founder__p"><div class="im" data-img="hala-keffiyeh" data-sizes="(max-width:899px) 88vw, 40vw"></div></div>
+  <figure><blockquote><p data-words></p></blockquote><figcaption class="rv"><b data-t="title"></b><span data-t="fr"></span></figcaption></figure></section>
+<section class="work" id="work" data-nav="work"><header><h2 data-t="w" data-rise></h2><p class="rv" data-t="wp"></p></header><div class="coll" id="coll"></div></section>
+<article class="ram" data-nav="work" aria-labelledby="ram-h"><header><h3 id="ram-h" data-rise><span data-t="p1"></span> <span>2026</span></h3><p class="rv" data-t="p1p"></p></header><div class="ram__r" id="results"></div></article>
+<article class="drama" data-tone="dark" data-nav="work" aria-labelledby="dr-h">
+  <header><h3 class="rv" id="dr-h" data-t="d"></h3><p class="rv" data-t="d0"></p></header>
+  <div class="reel" id="reel"></div>
+  <ul id="themes"></ul>
+  <div class="drama__x"><p class="rv" data-t="d1"></p><p class="rv" data-t="d2"></p></div>
+</article>
+<section class="join" id="contact" data-nav="contact"><header><h2 data-t="c" data-rise></h2><p class="rv" data-t="cp"></p></header>
+  <div class="forms"><a class="rv" data-href="training" target="_blank" rel="noopener"><b data-t="l1"></b><span class="btn" data-t="reg"></span></a><a class="rv" data-href="mafraq" target="_blank" rel="noopener"><b data-t="l2"></b><span class="btn" data-t="reg"></span></a></div>
+  <div class="also"><a class="pod rv" data-href="podcast" target="_blank" rel="noopener"><i></i><span><b data-t="l3"></b><span data-t="l3b"></span></span></a><p class="soc rv"><span data-t="follow"></span><a data-href="instagram" target="_blank" rel="noopener" lang="en">Instagram</a><a data-href="facebook" target="_blank" rel="noopener" lang="en">Facebook</a></p></div></section>
+<a class="home" href="#home" data-nav="contact"><span class="home__p" data-img="hala-1" data-sizes="120px"></span><span class="home__t"><i class="b"></i><em data-t="back"></em></span></a>
+</div>
+</main>
+<footer class="end"><img src="img/rafeeq.svg" alt="Rafeeq" width="556" height="170" loading="lazy"><p data-t="title"></p><a href="#top" data-top data-t="top"></a></footer>
+<dialog class="box" id="box"><img alt=""><p></p><div><button type="button" data-box="-1" data-ta="aria-label:dp"><i></i></button><button type="button" data-box="1" data-ta="aria-label:dn"><i></i></button><button type="button" data-box="0" data-ta="aria-label:close">×</button></div></dialog>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
